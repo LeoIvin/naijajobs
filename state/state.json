@@ -554,6 +554,7 @@
   "ashby:elevenlabs:ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2": "2026-10-21",
   "ashby:elevenlabs:ec04799b-6567-4032-8d6c-3c27261618e1": "2026-10-04",
   "ashby:elevenlabs:ec07a96a-35c1-491e-8184-4c19c999a120": "2026-10-16",
+  "ashby:elevenlabs:ec95ed66-4bf5-4821-bc69-96e0b1b54c16": "2026-11-28",
   "ashby:elevenlabs:ed5d50eb-e41a-48e4-bea0-3686176f0461": "2026-08-12",
   "ashby:elevenlabs:ede30aef-bc40-48b3-ae75-59cdc5d075b9": "2026-10-09",
   "ashby:elevenlabs:eec0ee0e-ad68-47af-a0a8-8d2191aee4ba": "2026-10-13",
@@ -15627,6 +15628,7 @@
   "greenhouse:samsara:8039916": "2026-09-01",
   "greenhouse:samsara:8042109": "2026-08-11",
   "greenhouse:samsara:8042387": "2026-11-28",
+  "greenhouse:samsara:8052685": "2026-11-28",
   "greenhouse:samsara:8053880": "2026-08-24",
   "greenhouse:samsara:8053884": "2026-08-05",
   "greenhouse:samsara:8054239": "2026-08-04",
@@ -23154,6 +23156,7 @@
   "smartrecruiters:servicenow:744000163834739": "2026-11-26",
   "smartrecruiters:servicenow:744000163889069": "2026-11-26",
   "smartrecruiters:servicenow:744000164004019": "2026-11-27",
+  "workable:fairmoney:00007C69D0": "2026-11-28",
   "workable:fairmoney:0051E27C32": "2026-11-19",
   "workable:fairmoney:0BD4D2A00E": "2026-09-21",
   "workable:fairmoney:0D0B313867": "2026-11-09",
@@ -23176,6 +23179,7 @@
   "workable:fairmoney:88EB42AD49": "2026-10-19",
   "workable:fairmoney:8B4A93C2E3": "2026-08-24",
   "workable:fairmoney:984E45D893": "2026-08-24",
+  "workable:fairmoney:9A6A0510DC": "2026-11-28",
   "workable:fairmoney:A922F33517": "2026-08-04",
   "workable:fairmoney:AADDFC4725": "2026-11-19",
   "workable:fairmoney:ABDE951426": "2026-10-07",
@@ -23204,6 +23208,7 @@
   "workable:fairmoney:F54DB83FDA": "2026-08-03",
   "workable:fairmoney:FD6CB9F0AA": "2026-10-06",
   "workable:fairmoney:FF89E2BB80": "2026-10-05",
+  "workable:helium-health:2C2FE797B0": "2026-11-28",
   "workable:helium-health:4886B8AA31": "2026-07-31",
   "workable:helium-health:4F8E919A66": "2026-10-22",
   "workable:helium-health:5FE7D06EF3": "2026-09-06",
@@ -23239,6 +23244,7 @@
   "workable:kuda:E40D0807AA": "2026-09-07",
   "workable:kuda:E7B7CA3E98": "2026-10-16",
   "workable:kuda:E96B878F8B": "2026-07-31",
-  "workable:kuda:FF114A9D2B": "2026-08-28"
+  "workable:kuda:FF114A9D2B": "2026-08-28",
+  "workable:kuda:FFFE3F7F2E": "2026-11-28"
  }
 }
